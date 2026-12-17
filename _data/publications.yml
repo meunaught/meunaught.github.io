@@ -8,9 +8,8 @@ main:
     authors: <strong>Mahadi Hasan</strong>, Anamul Hoque Emtiaj, Xiayan Ji, Wenxi Wang
     conference_short: LLM4Code-2027
     image: ./assets/img/cuverflo-teaser.png
-    conference: LLM4Code, co-located with ICSE 2027
     pdf: https://drive.google.com/file/d/156Ie1Jhlul-ZgEeyURClqROVd57-XeDs/view?usp=sharing
-    code: https://anonymous.4open.science/r/CuVerFlo-578C
+    code: https://github.com/meunaught/CuVerFlo
 
 #  - title: "TODO Paper Title"
 #    authors: <strong>Mahadi Hasan</strong>, TODO Coauthor, TODO Advisor

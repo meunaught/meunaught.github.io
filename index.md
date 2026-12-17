@@ -14,15 +14,20 @@ I am currently a Research Intern at [HIPREL Lab, UVA](https://wenxiwang.github.i
 - **AI for Software Engineering:** evaluating coding agents, hardening formal specifications against reward hacking
 - **SE, PL & Systems Security:** program analysis, testing, and formal methods
 
-{% comment %} News is hidden until there is something to announce (a preprint, paper, talk or award).
-To show it, add items, then delete these first two lines and the endcomment line below.
 ## News
 
-<!-- Newest first. Four or five items is plenty. -->
-{% endcomment %}
+<!-- Newest first, one short line each: **[Mon. YYYY]** what happened. -->
+- **[Dec. 2026]** Our paper [CuVerFlo](#publications) is accepted to [LLM4Code 2027](https://llm4code.github.io/), co-located with ICSE 2027.
+- **[Sep. 2026]** Joined [HIPREL Lab, UVA](https://wenxiwang.github.io/lab.html) as a Research Intern.
+- **[Jun. 2026]** Joined [UIUC++ SRSE 2026](https://uiuc-srse.github.io/) as a Summer Research Intern.
+- **[Feb. 2026]** Joined [AfterQuery Experts](https://experts.afterquery.com/) as a SWE, Testing & Eval contractor.
+- **[Aug. 2025]** Joined [Samsung Research](https://research.samsung.com/srbd) as a Software Engineer.
+- **[Sep. 2024]** Joined [Turing](https://www.turing.com/) as a Research Analyst.
 
 {% include_relative _includes/publications.md %}
 
+{% comment %} Experience is hidden because News already lists each role with its start date.
+To show it again, delete this line and the endcomment line below.
 ## Experience
 
 - **Research Intern**, [HIPREL Lab, UVA](https://wenxiwang.github.io/lab.html) &nbsp;·&nbsp; Sep 2026 – Present
@@ -30,6 +35,7 @@ To show it, add items, then delete these first two lines and the endcomment line
 - **SWE, Testing & Eval**, [AfterQuery Experts](https://experts.afterquery.com/) &nbsp;·&nbsp; Feb 2026 – Present
 - **Software Engineer**, [Samsung Research](https://research.samsung.com/srbd) &nbsp;·&nbsp; Aug 2025 – Jan 2026
 - **Research Analyst**, [Turing](https://www.turing.com/) &nbsp;·&nbsp; Sep 2024 – Jul 2025
+{% endcomment %}
 
 ## Selected Achievements
 
@@ -37,16 +43,12 @@ To show it, add items, then delete these first two lines and the endcomment line
 - **[ACM ICPC Dhaka Preliminary](https://icpc.global/ICPCID/T0EACN3Z08DJ)** &rarr; Top 4%, qualified for the Dhaka Regional &nbsp;·&nbsp; 2021
 - **[Code Samurai Hackathon](https://codesamuraibd.net/)** &rarr; Finalist, one of 46 teams from 27 universities nationwide &nbsp;·&nbsp; 2024
 - **[Meta Hacker Cup](https://www.facebook.com/codingcompetitions/hacker-cup/2020/certificate/2558089417837490)** &rarr; Top 20% globally, qualified for Round 1 &nbsp;·&nbsp; 2020
-- **Integration Bee** &rarr; Winner of the intra-university contest &nbsp;·&nbsp; 2023
-- **Intra-University CTF** &rarr; Top individual scorer &nbsp;·&nbsp; 2023
 
 ## Education
 
-- **[B.Sc. in Computer Science and Engineering](https://ssl.du.ac.bd/storage/private/fontView/images/syllabus/1685245754Syllabus2019-20signatured.pdf)**, [University of Dhaka](https://www.du.ac.bd/body/CSE)  
-  &#8627; CGPA: 3.45/4.00 &nbsp;·&nbsp; July 2025  
-  &#8627; Thesis: A HyperGraph-Based Approach for Financial Fraud Detection (grade 4/4)  
-  &#8627; Supervisor: [Prof. Chowdhury Farhan Ahmed](https://scholar.google.com/citations?user=0huuef0AAAAJ)  
-  &#8627; Admission: Top 0.1% in the entrance test, among 85,000+ candidates &nbsp;·&nbsp; 2019
+- **[B.Sc. in Computer Science and Engineering](https://ssl.du.ac.bd/storage/private/fontView/images/syllabus/1685245754Syllabus2019-20signatured.pdf)**, [University of Dhaka](https://www.du.ac.bd/body/CSE) &nbsp;·&nbsp; July 2025  
+  &#8627; Thesis: A HyperGraph-Based Approach for Financial Fraud Detection  
+  &#8627; Supervisor: [Prof. Chowdhury Farhan Ahmed](https://scholar.google.com/citations?user=0huuef0AAAAJ)
 
 ## Service
 
