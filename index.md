@@ -20,7 +20,7 @@ I am currently a Research Intern at [HIPREL Lab, UVA](https://wenxiwang.github.i
 - **[Dec. 2026]** Our paper [CuVerFlo](#publications) is accepted to [LLM4Code 2027](https://llm4code.github.io/), co-located with ICSE 2027.
 - **[Sep. 2026]** Joined [HIPREL Lab, UVA](https://wenxiwang.github.io/lab.html) as a Research Intern.
 - **[Jun. 2026]** Joined [UIUC++ SRSE 2026](https://uiuc-srse.github.io/) as a Summer Research Intern.
-- **[Feb. 2026]** Joined [AfterQuery Experts](https://experts.afterquery.com/) as a SWE, Testing & Eval contractor.
+- **[Feb. 2026]** Joined [AfterQuery Experts](https://experts.afterquery.com/) as a SWE, Testing & Eval.
 - **[Aug. 2025]** Joined [Samsung Research](https://research.samsung.com/srbd) as a Software Engineer.
 - **[Sep. 2024]** Joined [Turing](https://www.turing.com/) as a Research Analyst.
 
