@@ -8,6 +8,7 @@ main:
     authors: <strong>Mahadi Hasan</strong>, Anamul Hoque Emtiaj, Xiayan Ji, Wenxi Wang
     conference_short: LLM4Code-2027
     image: ./assets/img/cuverflo-teaser.png
+    url: https://arxiv.org/abs/2612.29125
     pdf: https://arxiv.org/pdf/2612.29125
     code: https://github.com/meunaught/CuVerFlo
 
@@ -15,7 +16,8 @@ main:
 #    authors: <strong>Mahadi Hasan</strong>, TODO Coauthor, TODO Advisor
 #    conference_short: TODO
 #    conference: Under review at TODO Venue <strong>(TODO)</strong>, 2026.
-#    pdf: https://arxiv.org/abs/TODO            # optional
+#    url: https://arxiv.org/abs/TODO            # optional, where the title links; falls back to pdf
+#    pdf: https://arxiv.org/pdf/TODO            # optional, the PDF button
 #    code: https://github.com/meunaught/TODO    # optional
 #    page: https://example.com/project-page     # optional
 #    bibtex: /assets/files/TODO.bib             # optional
