@@ -8,7 +8,7 @@ main:
     authors: <strong>Mahadi Hasan</strong>, Anamul Hoque Emtiaj, Xiayan Ji, Wenxi Wang
     conference_short: LLM4Code-2027
     image: ./assets/img/cuverflo-teaser.png
-    pdf: https://arxiv.org/abs/2612.29125
+    pdf: https://arxiv.org/pdf/2612.29125
     code: https://github.com/meunaught/CuVerFlo
 
 #  - title: "TODO Paper Title"
